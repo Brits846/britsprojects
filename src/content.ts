@@ -629,6 +629,14 @@ export const newBuildProject = {
       ],
     },
     {
+      title: 'First floor structure',
+      text: 'The first floor joists went in across the new walls, ready for the floor deck and the storey above.',
+      photos: [
+        { src: '/photos/real-floor-joists.webp', alt: 'New timber first floor joists spanning the blockwork walls' },
+        { src: '/photos/real-floor-joists-2.webp', alt: 'First floor joists in place under scaffolding' },
+      ],
+    },
+    {
       title: 'Steel frames at roof level',
       text: 'Structural steel frames were installed at the top of the building to carry the roof and create open space below it.',
       photos: [
@@ -661,14 +669,32 @@ export const newBuildProject = {
       ],
     },
   ],
+  /** More photos from the same site, beyond the stage-by-stage story. */
+  gallery: [
+    { src: '/photos/real-crane-delivery.webp', alt: 'Lorry crane lifting reinforcement onto site', caption: 'Steel delivered by crane' },
+    { src: '/photos/real-groundworks.webp', alt: 'Groundworks under way with insulation boards ready', caption: 'Groundworks' },
+    { src: '/photos/real-ground-floor-setout.webp', alt: 'Team setting out the ground floor walls on the new slab', caption: 'Ground floor set out' },
+    { src: '/photos/real-walls-scaffold-rise.webp', alt: 'Walls rising inside the scaffolding', caption: 'Walls and scaffold' },
+    { src: '/photos/real-steel-detail.webp', alt: 'Steel beam bolted to the top of a steel column', caption: 'Steel connection' },
+    { src: '/photos/real-window-openings.webp', alt: 'Blockwork room with window openings and a brick pier', caption: 'Window openings' },
+    { src: '/photos/real-brick-pier.webp', alt: 'Brick pier between two window openings, with a steel above', caption: 'Brick pier and steel' },
+    { src: '/photos/real-team-steel-frame.webp', alt: 'Team at roof level beside a red steel frame', caption: 'Team at roof level' },
+    { src: '/photos/real-roof-steel-trusses.webp', alt: 'Roof trusses going up over the steel frames', caption: 'Trusses over the steels' },
+    { src: '/photos/real-dormer-windows.webp', alt: 'Dormer windows framed inside the new roof', caption: 'Dormers framed' },
+    { src: '/photos/real-rooflights.webp', alt: 'Rooflights fitted between the rafters', caption: 'Rooflights in' },
+    { src: '/photos/real-slate-ridge.webp', alt: 'Slate roof and ridge complete under the temporary roof', caption: 'Slate and ridge' },
+  ],
 } as const;
 
 /** Short clips cut from the client's own site videos (sound removed), in build order. */
 export const siteClips = [
   { id: 'demolition', title: 'Demolition', text: 'The old house comes down' },
+  { id: 'digging-out', title: 'Digging out', text: 'Excavating and levelling the plot' },
   { id: 'setting-out', title: 'Setting out', text: 'Surveying before the piles' },
   { id: 'piling', title: 'Piling', text: 'Boring piles for the foundations' },
   { id: 'slab-rebar', title: 'Slab reinforcement', text: 'Steel fixed before the pour' },
+  { id: 'concrete-delivery', title: 'Concrete arrives', text: 'Mixer lorry and dumper on site' },
+  { id: 'damp-proof-course', title: 'Damp proof course', text: 'First courses on the new slab' },
   { id: 'steel-column', title: 'Steelwork', text: 'Steel column set on the slab' },
   { id: 'floor-joists', title: 'First floor', text: 'Joists in hangers on the blockwork' },
   { id: 'roof-dormers', title: 'Roof and dormers', text: 'Framed under a temporary roof' },
